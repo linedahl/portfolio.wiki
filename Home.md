@@ -12,3 +12,4 @@ Here is my text.
 ### Heading 3
 
 Welcome to the portfolio wiki!
+For more information or if you have any quetions, send me an email at [linedahlh@gmail.com](mailto:linedahlh@gmail.com). 
