@@ -8,6 +8,7 @@ Here is my text.
 | Reference       | Use it to provide additional information, such as a table with reference values, or additional information.    |
 
 ## Heading 2
+![dog](https://github.com/linedahl/portfolio/assets/156204539/33ac4b28-4c1b-4ed0-a6bc-55b86e906fcf)
 
 ### Heading 3
 
